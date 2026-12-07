@@ -1,0 +1,13 @@
+layers:
+- name: A_state_frames
+  sample_n: 37
+  confirmed_errors: 0
+- name: A_landmark_visibility_points
+  sample_n: 54
+  confirmed_errors: 0
+- name: B_event_candidates
+  sample_n: 8
+  confirmed_errors: 0
+permission_ok: true
+reference_ok: true
+review_complete: true

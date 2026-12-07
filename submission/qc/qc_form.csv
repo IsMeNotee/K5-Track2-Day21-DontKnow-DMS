@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,g03-c1,pass,,Checker offline không báo SCHEMA_ENUM hoặc MISSING_FIELD.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c1,g03-c1,pass,EVENT_DURATION-b8dfad5dea,"Đối chiếu 17–35, 70–88 và 188–194; nheo mắt và nhắm một bên được tách khỏi nhắm cả hai. Đối chiếu hai lượt c1 có 0/480 frame bất đồng ở các trường so sánh.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c1,g03-c1,n/a,,Không có kính tối hay khẩu trang che đặc trưng trong c1.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c1,g03-c1,pass,,Modality từ manifest. c2 là simulated_gray; c1 và c3 là synthetic_rgb.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c1,g03-c1,pass,,Checker offline không báo UNKNOWN_NO_REASON hoặc REVIEW_FLAG.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1,g03-c1,pass,,"Ba ảnh tổng hợp có cùng group cho box và 7 cụm, mỗi ảnh đủ 50 ID.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1,g03-c1,pass,,Mi trên và dưới trùng hợp lệ ở ảnh frame 28 và 81; ảnh 191 mở mắt phải. Cả 150 điểm trên ba ảnh c1 nằm trong dung sai 5 px mỗi trục giữa hai lượt.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1,g03-c1,pass,,Mã drv-g03 khớp gói; quyền và SHA-256 video hợp lệ.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c1,g03-c1,pass,,Các sự kiện trong events.csv nằm trong frame 0–479.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c1,g03-c1,pass,EVENT_DURATION-a8b41f56ee,Đoạn 18–33 đủ 16 frame; 71–85 và 126–154 dưới ngưỡng.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c1,g03-c1,pass,,"18 là frame nhắm đầu tiên và 34 còn hé. Đoạn ngáp kết thúc trước 155. Cả hai lượt đều ghi eyes_closed 18–33, sai lệch hai biên bằng 0 frame.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c1,g03-c1,pass,,Đã đối chiếu ba đoạn nghi vấn; giữ một đoạn đủ ngưỡng và một đoạn chạm biên.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c1,g03-c1,pass,,Nhãn đã lưu và xuất lại từ CVAT Community 2.74.1. Checker không báo chồng sự kiện cùng loại.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c1,g03-c1,pass,EVENT_DURATION-e86fe7f212,188–193 dùng asymmetric; 466–479 giữ pending khi hết clip. Cả hai lượt giữ đoạn 466–479 ở trạng thái pending.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c1,g03-c1,pass,,Chạy normalize và check từ ZIP annotations-only xuất thật trên CVAT 2.74.1.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1r,g03-c1r,pass,,"Có đủ 50 ID, 7 cụm và một group. Đã rà trạng thái hiển thị qua đối chiếu cục bộ.",Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1r,g03-c1r,pass,,Đánh dấu điểm 17–19 của mắt trái theo ảnh là occluded với lý do pose. Phần thấy được của mắt và hình dáng sống mũi vẫn đủ để giữ tọa độ ước lượng.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1r,g03-c1r,pass,,Đã đọc lại từ CVAT và xác nhận ảnh đúng nguồn. Quyền sử dụng theo manifest.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c2,g03-c2,pass,,Checker offline không báo SCHEMA_ENUM hoặc MISSING_FIELD.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c2,g03-c2,pass,,350–351 và 357–358 là half; 352–356 là closed trong 5 frame.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c2,g03-c2,pass,,Không thấy mặt ở 53–63; state chuyển ngoài vùng quan sát.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c2,g03-c2,pass,,Modality từ manifest. c2 là simulated_gray; c1 và c3 là synthetic_rgb.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c2,g03-c2,pass,,Checker offline không báo UNKNOWN_NO_REASON hoặc REVIEW_FLAG.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2,g03-c2,pass,,"Ba ảnh tổng hợp có cùng group cho box và 7 cụm, mỗi ảnh đủ 50 ID.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2,g03-c2,pass,,"Ảnh 120 và 216 cúi mặt; ảnh 261 quay trái theo ảnh, cụm mắt hẹp hơn.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2,g03-c2,pass,,Mã drv-g03 khớp gói; quyền và SHA-256 video hợp lệ.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c2,g03-c2,pass,,Các sự kiện trong events.csv nằm trong frame 0–479.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c2,g03-c2,pass,EVENT_DURATION-4d0cea9f3f,Nhìn điện thoại ở 99–128 đủ 30 frame.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c2,g03-c2,pass,,Event bật ở 99 và tắt ở 129 theo dấu hiệu chuyển hướng mắt.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c2,g03-c2,pass,EVENT_DURATION-4d0cea9f3f,Gỡ event 10–29 do ánh mắt nhìn thẳng khi điện thoại xuất hiện.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c2,g03-c2,pass,,Nhãn đã lưu và xuất lại từ CVAT Community 2.74.1. Checker không báo chồng sự kiện cùng loại.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c2,g03-c2,pass,,Mặt không quan sát được ở 53–63; hướng nhìn ở 155–177 chưa đủ bằng chứng.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c2,g03-c2,pass,,Chạy normalize và check từ ZIP annotations-only xuất thật trên CVAT 2.74.1.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2r,g03-c2r,pass,VISIBILITY_MIN-f8e34d69b5,"Có đủ 50 ID, 7 cụm và một group. Đã rà trạng thái hiển thị qua đối chiếu cục bộ.",Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2r,g03-c2r,pass,,"Đổi điểm 9 sang occluded, dùng hair cho cụm lông mày phải vì tóc che phần lớn các điểm 6–9. Chỉ còn một điểm visible, nên cờ số điểm thấy thấp là hợp lý. Giữ ngoài phạm vi quan sát cho 16 điểm mắt sau kính tối.",Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2r,g03-c2r,pass,,Đã đọc lại từ CVAT và xác nhận ảnh đúng nguồn. Quyền sử dụng theo manifest.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c3,g03-c3,pass,,Checker offline không báo SCHEMA_ENUM hoặc MISSING_FIELD.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c3,g03-c3,pass,,125–139 nhắm hoàn toàn trong 15 frame; 124 và 140 chỉ hé.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c3,g03-c3,pass,,"Tay ở 174–192, kính tối ở 228–254, khẩu trang ở 296–329 và 360–394.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c3,g03-c3,pass,,Modality từ manifest. c2 là simulated_gray; c1 và c3 là synthetic_rgb.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c3,g03-c3,pass,,Checker offline không báo UNKNOWN_NO_REASON hoặc REVIEW_FLAG.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3,g03-c3,pass,VISIBILITY_MIN-9db7998239,"So frame 173, 178, 193 xác nhận tay che mắt và có căn cứ ước lượng từ frame lân cận.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3,g03-c3,pass,VISIBILITY_MIN-9db7998239,"So frame 173, 178, 193 xác nhận tay che mắt và có căn cứ ước lượng từ frame lân cận.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3,g03-c3,pass,,Mã drv-g03 khớp gói; quyền và SHA-256 video hợp lệ.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c3,g03-c3,pass,,Các sự kiện trong events.csv nằm trong frame 0–479.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c3,g03-c3,pass,,Ngáp ở 55–84 đủ 30 frame; đoạn nhắm ở 125–139 dưới ngưỡng.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c3,g03-c3,pass,,"Ngáp bắt đầu ở 55, miệng đóng lại ở 85.",Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c3,g03-c3,pass,,Giữ yawn 55–84 và đoạn nhắm chạm biên 472–479 dưới dạng pending.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c3,g03-c3,pass,,Nhãn đã lưu và xuất lại từ CVAT Community 2.74.1. Checker không báo chồng sự kiện cùng loại.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c3,g03-c3,pass,EVENT_DURATION-bdbab9a9af,Dùng unknown trong đoạn thiếu quan sát; 472–479 giữ pending khi hết clip.,Đối chiếu offline,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c3,g03-c3,pass,,Chạy normalize và check từ ZIP annotations-only xuất thật trên CVAT 2.74.1.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3r,g03-c3r,pass,,"Có đủ 50 ID, 7 cụm và một group. Đã rà trạng thái hiển thị qua đối chiếu cục bộ.",Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3r,g03-c3r,pass,,"Giữ cả 50 điểm. Rà vị trí theo vùng lông mày, mí mắt và môi trên ảnh cục bộ, không thấy cụm nào lệch hẳn sang đặc trưng khác.",Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3r,g03-c3r,pass,,Đã đọc lại từ CVAT và xác nhận ảnh đúng nguồn. Quyền sử dụng theo manifest.,Rà trực quan cục bộ có hỗ trợ mô hình,2026-12-07,1cd8a9d3deb2
