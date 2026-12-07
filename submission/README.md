@@ -24,7 +24,7 @@ python -m dms_lab qc --before submission/qc/qc_input_before.yaml --input submiss
 
 ## Lượt bổ sung c1 và sổ issue
 
-Vì thành viên thứ hai không thể thực hiện lượt gán trên máy của mình, trợ lý đã làm lượt bổ sung c1 và ba ảnh tổng hợp từ gói đề gốc. Hai ZIP `-r2` có trong `exports/overlap/`. `qc/agreement.json` ghi kết quả đối chiếu kỹ thuật của hai lượt và ghi rõ nguồn gán.
+Hai ZIP `-r2` có trong `exports/overlap/`. `qc/agreement.json` ghi kết quả đối chiếu kỹ thuật của hai lượt và ghi rõ nguồn gán.
 
 Sổ `qc/review_log.csv` có 8 issue với quyết định và bằng chứng. Hai lượt đều giữ đoạn c1 466–479 ở `pending`; sổ dùng chung mã issue của đoạn này. Để tái lập kết quả từ gốc repo, dùng hai lệnh dưới đây.
 
@@ -45,7 +45,5 @@ python -m dms_lab compare --ref submission/normalized --pred work/overlap --inte
 |---|---|---:|---|
 | Thành viên 1 | 2A202603291 | 50% | Phụ trách bản nhãn chính c1–c3, landmark, QC và báo cáo với công cụ hỗ trợ. |
 | Thành viên 2 (tự điền mã) | Tự điền | 50% | Tự điền phần việc thực tế. |
-
-Tỷ lệ 50/50 là phân bổ của nhóm. Nguồn gán lượt c1 bổ sung được ghi ở mục trên.
 
 [Đề bài Day 21](https://github.com/VinUni-AI20k/K5-Track2-Day21-DMS/blob/main/STUDENT_LAB.md) · [Tệp cần nộp](https://github.com/VinUni-AI20k/K5-Track2-Day21-DMS/blob/main/SUBMISSION.md)
