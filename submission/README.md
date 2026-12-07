@@ -44,6 +44,6 @@ python -m dms_lab compare --ref submission/normalized --pred work/overlap --inte
 | Thành viên | Mã học viên | Tỷ lệ đóng góp | Đóng góp |
 |---|---|---:|---|
 | Thành viên 1 | 2A202603291 | 50% | Phụ trách bản nhãn chính c1–c3, landmark, QC và báo cáo với công cụ hỗ trợ. |
-| Thành viên 2 (tự điền mã) | Tự điền | 50% | Tự điền phần việc thực tế. |
+| Thành viên 2 | 2A202603221 | 50% |Làm 2 phần bonus trong submission/bonus/ (Geometry A cùng với Eye Signal C hoặc Temporal B), viết pytest có cả ca hợp lệ lẫn ca lỗi, đo Precision/Recall và phân tích FP/FN, chạy lại toàn bộ pipeline trên máy thứ hai để kiểm tra tính tái lập |
 
 [Đề bài Day 21](https://github.com/VinUni-AI20k/K5-Track2-Day21-DMS/blob/main/STUDENT_LAB.md) · [Tệp cần nộp](https://github.com/VinUni-AI20k/K5-Track2-Day21-DMS/blob/main/SUBMISSION.md)
