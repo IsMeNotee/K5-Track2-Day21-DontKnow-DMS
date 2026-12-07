@@ -33,9 +33,6 @@ Ba clip G03 có 1.440 frame, trong đó 1.429 frame có mặt quan sát được
 Rà trực quan dùng các vùng cắt và mô hình chạy cục bộ. Vị trí điểm được đối chiếu với vùng mắt, lông mày và môi trên ảnh gốc. Các bảng vẫn dùng mẫu kiểm trước/sau của bài lab.
 
 ## Quyết định QC
-
-**Rework (batch) trước khi sửa, Release sau khi sửa.** Đã rà cả ba ảnh LaPa trên máy, xuất lại các ZIP có thay đổi từ CVAT Community 2.74.1 và chạy lại QC. Theo xác nhận của nhóm, Coach chấp nhận lượt c1 có hỗ trợ. Các đoạn chạm biên đúng quy tắc vẫn là pending.
-
 | Tầng | Mẫu kiểm cục bộ | Lỗi trước | Lỗi sau |
 |---|---:|---:|---:|
 | State | 37 frame trọng điểm | 20/37 (54,1%) | 0/37 |
